@@ -39,4 +39,4 @@ El conflicto fue resuelto manualmente, conservando la descripcion del proyecto y
 - PokeAPI
 
 
-Estado del conflicto controlado: pendiente.
+Estado del conflicto controlado: version B.
