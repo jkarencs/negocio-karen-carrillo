@@ -39,4 +39,11 @@ El conflicto fue resuelto manualmente, conservando la descripcion del proyecto y
 - PokeAPI
 
 
-Estado del conflicto controlado: version B.
+Estado del coflicto controlado : practica completada.
+
+
+## Conflicto controlado
+
+1. Se crearon dos ramas diferentes que modificaron la misma linea del README.
+2. Al integrar los cambios Git detecto un conflicto entre ambas versiones.
+3. Se resolvio manualmente el conflicto y se guardo la version final.
