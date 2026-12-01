@@ -37,3 +37,6 @@ El conflicto fue resuelto manualmente, conservando la descripcion del proyecto y
 - JavaScript
 - Fetch API
 - PokeAPI
+
+
+Estado del conflicto controlado: pendiente.
