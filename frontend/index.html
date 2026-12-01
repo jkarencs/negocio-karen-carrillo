@@ -1,15 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buscador Pokemon</title>
+
+    <title>Buscador de Pokemon</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Mi buscador de Pokemon</h1>
+    <main class="contenedor">
 
-    <p>Bienvenido a mi proyecto de PokeAPI.</p>
+        <h1>Buscador de Pokemon</h1>
+
+        <p>Consulta informacion de tus Pokemon favoritos.</p>
+
+        <div class="buscador">
+
+            <input
+                type="text"
+                id="pokemonInput"
+                placeholder="Escribe un Pokemon..."
+            >
+
+            <button id="buscarBtn">Buscar</button>
+
+        </div>
+
+        <div id="mensaje"></div>
+
+        <section id="resultado" class="tarjeta oculto">
+
+            <h2 id="nombre"></h2>
+
+            <img id="imagen" src="" alt="Imagen del Pokemon">
+
+            <p>
+                <strong>Tipos:</strong>
+                <span id="tipos"></span>
+            </p>
+
+            <p>
+                <strong>Peso:</strong>
+                <span id="peso"></span> kg
+            </p>
+
+            <p>
+                <strong>Altura:</strong>
+                <span id="altura"></span> m
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
 
 </body>
 </html>
